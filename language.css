@@ -1,0 +1,546 @@
+.ulab {
+  --ul-ink: #1c2430;
+  --ul-muted: #526071;
+  --ul-line: #dce1e5;
+  --ul-paper: #fff;
+  --ul-wash: #f5f7f9;
+  --ul-b: #4a48bd;
+  --ul-teal: #096c61;
+  --ul-a: #9ba9b8;
+  color: var(--ul-ink);
+  display: grid;
+  gap: 16px;
+  font-size: 1rem;
+  max-width: 100%;
+  min-width: 0;
+  scroll-margin-top: 1rem;
+}
+.ulab * {
+  box-sizing: border-box;
+}
+.ulab :is(h2, h3, h4, p, pre, ul) {
+  margin: 0;
+}
+.ulab h2 {
+  font: inherit;
+  font-size: clamp(1.5rem, 2vw, 2.05rem);
+  font-weight: 650;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+.ulab h3 {
+  font: inherit;
+  font-size: 1.16rem;
+  font-weight: 660;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+.ulab h4 {
+  font: inherit;
+  font-weight: 650;
+}
+.ulab p,
+.ulab li {
+  line-height: 1.55;
+}
+.ulab button,
+.ulab textarea,
+.ulab input {
+  font: inherit;
+  color: inherit;
+}
+.ulab button {
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    background 0.15s,
+    transform 0.15s,
+    border-color 0.15s;
+}
+.ulab button:active:not(:disabled) {
+  transform: scale(0.985);
+}
+.ulab button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.ulab :focus-visible {
+  outline: 3px solid #5156cb;
+  outline-offset: 3px;
+}
+.ulab .ul-card,
+.ulab .ul-guide {
+  padding: clamp(16px, 2.3vw, 26px);
+  border: 1px solid var(--ul-line);
+  border-radius: 16px;
+  background: var(--ul-paper);
+  min-width: 0;
+}
+.ulab .ul-guide {
+  border-color: #c8cde8;
+  background: linear-gradient(115deg, #f7f8ff, #f4f8f8);
+}
+.ulab .ul-g-top {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  color: var(--ul-muted);
+  font-size: 0.82rem;
+}
+.ulab .ul-kicker {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  font-weight: 730;
+  color: var(--ul-b);
+}
+.ulab .ul-track {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+.ulab .ul-track i {
+  height: 3px;
+  width: 26px;
+  background: #d8dce7;
+  border-radius: 3px;
+}
+.ulab .ul-track .ul-filled {
+  background: var(--ul-b);
+}
+.ulab .ul-guide p {
+  margin-top: 7px;
+  max-width: 76ch;
+  color: #414d5c;
+}
+.ulab .ul-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+.ulab .ul-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 18px;
+}
+.ulab .ul-glyph {
+  font:
+    600 1rem/1 ui-monospace,
+    monospace;
+  display: grid;
+  place-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: #eef0ff;
+  color: var(--ul-b);
+}
+.ulab label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  font-weight: 650;
+  margin: 13px 0 6px;
+}
+.ulab label small,
+.ulab .ul-muted,
+.ulab .ul-controls p,
+.ulab .ul-fixtures > p,
+.ulab .ul-fold-body > p,
+.ulab .ul-fold-body li {
+  font-size: 0.9rem;
+  color: var(--ul-muted);
+}
+.ulab label small {
+  font-size: 0.78rem;
+  font-weight: 450;
+}
+.ulab textarea,
+.ulab input[type="number"] {
+  background: #fcfcfd;
+  border: 1px solid #c3cad2;
+  border-radius: 8px;
+  padding: 9px 11px;
+  width: 100%;
+  line-height: 1.42;
+}
+.ulab textarea {
+  resize: vertical;
+  display: block;
+  min-height: 50px;
+}
+.ulab .ul-chips,
+.ulab .ul-answers,
+.ulab .ul-tokenlist,
+.ulab .ul-nav,
+.ulab .ul-seed {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.ulab .ul-chips {
+  margin: 10px 0;
+}
+.ulab button {
+  background: white;
+  border: 1px solid #ccd2d9;
+  border-radius: 8px;
+  padding: 7px 11px;
+  min-height: 34px;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  font-weight: 560;
+}
+.ulab button:hover:not(:disabled) {
+  background: #f0f2f7;
+  border-color: #a6adbb;
+}
+.ulab button[aria-pressed="true"] {
+  background: #eeedff;
+  border-color: #aaa7e5;
+  color: #393488;
+}
+.ulab details > summary {
+  cursor: pointer;
+  font-weight: 620;
+  line-height: 1.5;
+  color: var(--ul-ink);
+}
+.ulab details > summary::marker {
+  color: var(--ul-muted);
+}
+.ulab .ul-controls {
+  border-top: 1px solid var(--ul-line);
+  padding-top: 11px;
+  margin-top: 13px;
+}
+.ulab .ul-controls summary {
+  font-size: 0.87rem;
+}
+.ulab .ul-controls input[type="range"] {
+  width: 100%;
+  accent-color: var(--ul-b);
+}
+.ulab .ul-controls p {
+  margin: 3px 0 10px;
+}
+.ulab output {
+  color: var(--ul-b);
+  font-variant-numeric: tabular-nums;
+}
+.ulab .ul-seed {
+  flex-wrap: nowrap;
+}
+.ulab .ul-seed input {
+  min-width: 0;
+  flex: 1;
+}
+.ulab .ul-prefix,
+.ulab .ul-inspect {
+  border-radius: 9px;
+  background: #f2f4f6;
+  padding: 11px 13px;
+  margin: 6px 0 13px;
+  overflow-wrap: anywhere;
+}
+.ulab code,
+.ulab pre,
+.ulab .ul-tokenlist button {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+.ulab .ul-prefix > span {
+  color: var(--ul-b);
+  font-weight: 750;
+}
+.ulab .ul-legend {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: var(--ul-muted);
+  margin: 8px 0;
+}
+.ulab .ul-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.ulab .ul-legend i {
+  width: 9px;
+  height: 9px;
+  background: var(--ul-a);
+  border-radius: 50%;
+}
+.ulab .ul-legend span:nth-child(2) i {
+  background: var(--ul-b);
+}
+.ulab .ul-bars {
+  display: grid;
+  grid-template-columns: minmax(40px, auto) minmax(50px, 1fr) minmax(48px, auto);
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+.ulab .ul-bars code {
+  min-width: 6ch;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.ulab .ul-bars-body {
+  display: grid;
+  gap: 5px;
+}
+.ulab .ul-bars-body > div {
+  background: #eef1f4;
+  height: 7px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.ulab .ul-bars-body i {
+  display: block;
+  height: 100%;
+  background: var(--ul-a);
+  border-radius: inherit;
+  transition: width 0.25s;
+}
+.ulab .ul-bars-body > div:nth-child(2) i {
+  background: var(--ul-b);
+}
+.ulab .ul-values {
+  display: grid;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.75rem;
+  text-align: right;
+  line-height: 1.2;
+  color: var(--ul-muted);
+}
+.ulab .ul-values strong {
+  color: var(--ul-b);
+}
+.ulab .ul-effect {
+  margin-top: 12px;
+  border-left: 3px solid var(--ul-b);
+  padding: 8px 11px;
+  background: #f4f3ff;
+  font-size: 0.9rem;
+  border-radius: 0 6px 6px 0;
+}
+.ulab .ul-outputs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.ulab .ul-outputs > div {
+  min-width: 0;
+  padding: 13px;
+  border-radius: 10px;
+  background: #f3f5f7;
+  border: 1px solid #e0e5ea;
+}
+.ulab .ul-outputs > div + div {
+  background: #f5f4fd;
+  border-color: #e0ddf3;
+}
+.ulab .ul-outputs b {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--ul-muted);
+  margin-bottom: 7px;
+}
+.ulab .ul-outputs pre,
+.ulab .ul-inspect {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+  font-size: 0.91rem;
+}
+.ulab .ul-fixtures {
+  margin-top: 20px;
+}
+.ulab .ul-tablewrap {
+  overflow-x: auto;
+}
+.ulab table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.87rem;
+  text-align: left;
+}
+.ulab caption {
+  text-align: left;
+  font-weight: 660;
+  margin: 14px 0 5px;
+}
+.ulab th,
+.ulab td {
+  padding: 8px 5px;
+  border-bottom: 1px solid var(--ul-line);
+  vertical-align: top;
+}
+.ulab td small,
+.ulab th small {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--ul-muted);
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+.ulab .ul-pass {
+  color: var(--ul-teal);
+}
+.ulab .ul-fail {
+  color: #9c482c;
+}
+.ulab .ul-fold {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.ulab .ul-fold-body {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.ulab .ul-fold-body .ul-chips {
+  margin: 1px 0;
+}
+.ulab .ul-tokenlist button {
+  font-weight: 540;
+  padding: 5px 8px;
+  min-height: 30px;
+}
+.ulab .ul-ledger {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.ulab .ul-ledger span {
+  background: var(--ul-wash);
+  padding: 9px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  color: var(--ul-muted);
+}
+.ulab .ul-ledger b {
+  display: block;
+  color: var(--ul-ink);
+  font-size: 0.92rem;
+}
+.ulab .ul-check h3 {
+  margin: 8px 0 13px;
+}
+.ulab .ul-check p {
+  color: var(--ul-muted);
+  font-size: 0.92rem;
+  margin-top: 10px;
+}
+.ulab .ul-check p:empty {
+  display: none;
+}
+.ulab .ul-nav {
+  justify-content: space-between;
+  border-top: 1px solid var(--ul-line);
+  padding-top: 13px;
+  margin-top: 14px;
+}
+.ulab .ul-primary,
+.ulab .ul-primary:hover:not(:disabled) {
+  background: #302d74;
+  color: white;
+  border-color: #302d74;
+}
+.ulab .ul-corpus > div {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--ul-line);
+  padding: 6px 0;
+}
+.ulab .ul-corpus code {
+  font-size: 0.84rem;
+  overflow-wrap: anywhere;
+}
+.ulab .ul-corpus small {
+  color: var(--ul-muted);
+  font-size: 0.76rem;
+}
+.ulab .ul-fold-body ul {
+  padding-inline-start: 20px;
+}
+.ulab .ul-sources a {
+  color: var(--ul-b);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+@container (max-width:740px) {
+  .ulab .ul-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 850px) {
+  .ulab .ul-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 550px) {
+  .ulab .ul-outputs {
+    grid-template-columns: 1fr;
+  }
+  .ulab .ul-card,
+  .ulab .ul-guide {
+    border-radius: 12px;
+  }
+  .ulab .ul-answers {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ulab * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+.ulab select {
+  font: inherit;
+  max-width: 100%;
+  justify-self: start;
+  background: #fcfcfd;
+  color: var(--ul-ink);
+  border: 1px solid #c3cad2;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+.ulab .ul-math {
+  margin-top: 9px;
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  background: var(--ul-wash);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.ulab .ul-corpus details {
+  padding: 7px 0;
+  border-bottom: 1px solid var(--ul-line);
+}
+.ulab .ul-corpus details ul {
+  margin: 7px 0;
+}
+.ulab .ul-corpus summary {
+  font-weight: 500;
+}
+.ulab .ul-corpus summary b {
+  color: var(--ul-b);
+  font-size: 0.82rem;
+}

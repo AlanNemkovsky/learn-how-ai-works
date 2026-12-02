@@ -1,0 +1,388 @@
+.llive {
+  --ll-dark: #202637;
+  --ll-muted: #546170;
+  --ll-line: #d9dfe6;
+  --ll-violet: #4544aa;
+  --ll-green: #006c60;
+  display: grid;
+  gap: 15px;
+  color: var(--ll-dark);
+  font-size: 1rem;
+}
+.llive * {
+  box-sizing: border-box;
+}
+.llive :is(h2, h3, h4, p, pre) {
+  margin: 0;
+}
+.llive header {
+  padding-block: 8px;
+}
+.llive h2 {
+  font-weight: 650;
+  line-height: 1.14;
+  font-size: clamp(1.45rem, 2.5vw, 2.2rem);
+  letter-spacing: -0.04em;
+  margin: 6px 0;
+}
+.llive h3 {
+  font-size: 1.3rem;
+  letter-spacing: -0.03em;
+  margin: 3px 0 0;
+}
+.llive p {
+  line-height: 1.55;
+}
+.llive header p {
+  max-width: 76ch;
+  color: var(--ll-muted);
+}
+.llive .ll-kicker {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.76rem;
+  letter-spacing: 0.11em;
+  color: var(--ll-green);
+}
+.llive .ll-card {
+  min-width: 0;
+  border: 1px solid var(--ll-line);
+  border-radius: 16px;
+  padding: clamp(16px, 2.1vw, 26px);
+  background: #fff;
+}
+.llive .ll-model {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--ll-line);
+  padding-bottom: 13px;
+  margin-bottom: 13px;
+}
+.llive label {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+  font-size: 0.9rem;
+  font-weight: 620;
+}
+.llive :is(select, textarea, input, button) {
+  font: inherit;
+  color: inherit;
+}
+.llive :is(select, textarea, input[type="text"]) {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid #bfc9d2;
+  border-radius: 8px;
+  background: #fcfcfd;
+  line-height: 1.4;
+}
+.llive textarea {
+  resize: vertical;
+  min-height: 54px;
+}
+.llive small,
+.llive .ll-note {
+  font-size: 0.88rem;
+  color: var(--ll-muted);
+}
+.llive .ll-form,
+.llive .ll-pair,
+.llive .ll-short {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+.llive .ll-note {
+  margin: 10px 0 0;
+}
+.llive .ll-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 13px;
+}
+.llive button {
+  font-size: 0.9rem;
+  font-weight: 650;
+  min-height: 38px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  border: 1px solid #bdc6ce;
+  background: #fff;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.llive .ll-primary {
+  background: #183e38;
+  color: #fff;
+  border-color: #183e38;
+}
+.llive button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.llive :focus-visible {
+  outline: 3px solid #6254cc;
+  outline-offset: 3px;
+}
+.llive .ll-status:not(:empty) {
+  padding: 8px 0 0;
+  font-size: 0.87rem;
+  color: var(--ll-green);
+  font-weight: 580;
+}
+.llive progress {
+  width: 100%;
+  margin-top: 8px;
+  accent-color: var(--ll-green);
+}
+.llive .ll-result-title,
+.llive .ll-lane {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.llive .ll-date,
+.llive .ll-lane span {
+  color: var(--ll-muted);
+  font-weight: 450;
+  font-size: 0.78rem;
+}
+.llive .ll-delta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: #eaf5f2;
+  color: #10483f;
+  border: 1px solid #c9e4dd;
+  border-radius: 11px;
+  padding: 14px;
+  margin: 14px 0;
+}
+.llive .ll-delta > div > span {
+  display: block;
+  font-size: 0.85rem;
+}
+.llive .ll-delta strong {
+  display: block;
+  font-size: clamp(1.4rem, 2.6vw, 2.2rem);
+  font-weight: 670;
+  letter-spacing: -0.055em;
+  line-height: 1.2;
+  margin-top: 5px;
+}
+.llive .ll-delta strong span {
+  color: #6f9e94;
+}
+.llive .ll-delta p {
+  max-width: 29ch;
+  font-size: 0.9rem;
+}
+.llive .ll-pair article {
+  min-width: 0;
+  border: 1px solid var(--ll-line);
+  background: #f5f7f8;
+  border-radius: 10px;
+  padding: 13px;
+}
+.llive .ll-pair article + article {
+  background: #f3f1fb;
+  border-color: #ddd9ef;
+}
+.llive .ll-lane {
+  margin-bottom: 11px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.llive code,
+.llive pre {
+  font-family: ui-monospace, monospace;
+}
+.llive .ll-generated,
+.llive pre {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  font-size: 0.88rem;
+}
+.llive .ll-generated span {
+  color: #566477;
+}
+.llive .ll-pair small {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.76rem;
+}
+.llive .ll-disclosure {
+  border-top: 1px solid var(--ll-line);
+  margin-top: 15px;
+  padding-top: 12px;
+}
+.llive summary {
+  cursor: pointer;
+  font-weight: 620;
+}
+.llive .ll-inspector {
+  display: grid;
+  gap: 6px;
+  margin-top: 12px;
+}
+.llive .ll-inspector label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.llive .ll-inspector select {
+  width: auto;
+}
+.llive input[type="range"] {
+  width: 100%;
+  accent-color: var(--ll-violet);
+}
+.llive .ll-ranked {
+  display: grid;
+  grid-template-columns: 2ch minmax(4ch, auto) minmax(40px, 1fr) minmax(
+      60px,
+      auto
+    );
+  gap: 10px;
+  align-items: center;
+  padding: 5px 0;
+  font-size: 0.84rem;
+}
+.llive .ll-ranked code {
+  overflow-wrap: anywhere;
+}
+.llive .ll-ranked i {
+  height: 7px;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #eceff1;
+}
+.llive .ll-ranked b {
+  display: block;
+  background: var(--ll-violet);
+  height: 100%;
+  border-radius: inherit;
+}
+.llive .ll-ranked strong {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.llive .ll-before,
+.llive pre {
+  border-radius: 7px;
+  padding: 9px;
+  background: #f1f4f6;
+  font-size: 0.84rem;
+  overflow-wrap: anywhere;
+}
+.llive .ll-disclosure > p,
+.llive .ll-disclosure > h4,
+.llive .ll-disclosure > small {
+  display: block;
+  margin: 10px 0;
+  font-size: 0.9rem;
+}
+.llive .ll-disclosure code {
+  overflow-wrap: anywhere;
+}
+.llive a {
+  color: var(--ll-violet);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+@media (max-width: 680px) {
+  .llive .ll-form,
+  .llive .ll-pair {
+    grid-template-columns: 1fr;
+  }
+  .llive .ll-delta p {
+    max-width: none;
+  }
+}
+.llive .ll-eff > summary {
+  font-size: 1.04rem;
+}
+.llive .ll-eff p {
+  margin-top: 10px;
+}
+.llive .ll-eff-config {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 10px 0;
+}
+.llive .ll-eff-config div {
+  background: #f3f5f7;
+  border-radius: 8px;
+  padding: 9px;
+}
+.llive .ll-eff-config code,
+.llive .ll-eff-config small {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.llive .ll-eff-items {
+  display: grid;
+  gap: 9px;
+}
+.llive .ll-eff-items article {
+  border: 1px solid var(--ll-line);
+  border-radius: 10px;
+  padding: 12px;
+}
+.llive .ll-eff-numbers {
+  display: flex;
+  gap: 6px 15px;
+  flex-wrap: wrap;
+  font-size: 0.88rem;
+  margin-top: 4px;
+  color: var(--ll-green);
+}
+.llive .ll-eff-context {
+  line-height: 1.4;
+}
+.llive .ll-eff-items details {
+  margin: 10px 0;
+  font-size: 0.86rem;
+}
+@media (max-width: 680px) {
+  .llive .ll-eff-config {
+    grid-template-columns: 1fr;
+  }
+}
+.llive .ll-headline[hidden] {
+  display: none;
+}
+.llive .ll-headline {
+  background: linear-gradient(115deg, #f7fcf6, #f0f7f3);
+  border-color: #bfd5c6;
+}
+.llive [data-live="result"] {
+  min-width: 0;
+}
+.llive [data-live="result"] .ll-pair {
+  margin-top: 13px;
+}
+@media (min-width: 1100px) {
+  .llive {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    align-items: start;
+  }
+  .llive > header,
+  .llive > .ll-headline,
+  .llive > .ll-eff {
+    grid-column: 1/-1;
+  }
+}
