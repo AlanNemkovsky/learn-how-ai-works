@@ -1,5 +1,7 @@
 # Learn How AI Works
 
+[Open the interactive course](https://alannemkovsky.me/learn-how-ai-works/) · [Try the zookeeper experiment](https://alannemkovsky.me/learn-how-ai-works/#/lab/chat/live)
+
 An interactive field guide for someone starting with zero AI background. The opening experiment holds “Where should I go today?” and the answer prefix fixed, then adds “My dad was a zookeeper.” Learners can inspect the next-token distribution before and after the change.
 
 ## Run locally
